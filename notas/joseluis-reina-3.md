@@ -165,7 +165,7 @@ Como podemos localizar en la imagen, el sistema operativo tiene el nombre de "LA
 
 A las **23:26 UTC+1 Madrid/Europa** mediante el artifacts "USB Device Attached" dentro de la herramienta Autopsy versión 4.23.1, encontramos lo siguiente:
 
-![hallazgo-usb](../captura/P6-datos-usb.png)
+![hallazgo-usb](../capturas/P6-datos-usb.png)
 
 Los datos que encontramos son:
 - Fabricante: Kingston Technology
@@ -181,20 +181,20 @@ A las **23:47 UTC+1 Madrid/Europa** usamos para realizar esta búsqueda el artif
 
 Al no facilitarnos el horario de trabajo del usuario, no podemos identificar con seguridad si el usuario realiza actividades personales en ese horario.
 
-![horario](../captura/P7-horario.png)
+![horario](../capturas/P7-horario.png)
 
 Podemos observar que el usuario "Richard" hace búsquedas con respecto a su trabajo por lo que mediante esto interpretamos su horario de trabajo de 1 de la tarde a 1 de la mañana aproximadamente. 
 Teniendo en cuenta lo anterior, vemos que no usa el usuario "Richard" para búsquedas personales pero si localizamos estas dentro del usuario "Default"
 
-![historial](../captura/P8-historial.png) 
+![historial](../capturas/P8-historial.png) 
 
 Aqui localizamos que el usuario realiza búsquedas sobre futbol y deportes, presuntamente en horario de trabajo como mencionamos antes sobre su horario.
 
-![historial](../captura/P9-historial-musica.png) 
+![historial](../capturas/P9-historial-musica.png) 
 
 Mediante esta otra captura podemos ver como usa el usuario "Default" para búsquedas de música, al igual que antes, en presunto horario de trabajo.
 
-![historial](../captura/P10-historial-pelis.png) 
+![historial](../capturas/P10-historial-pelis.png) 
 
 De la misma forma podemos ver búsquedas de películas en el usuario "Default".
 
@@ -205,15 +205,15 @@ debería de ser compartido por la empresa.
 
 A las **00:30 UTC+1 Madrid/Europa** usamos el artifact "E-mail Messages" dentro de la herramienta Autopsy versión 4.23.1.
 
-![correos](../captura/P11-correo-melaspiro.png) 
+![correos](../capturas/P11-correo-melaspiro.png) 
 Dentro del artifact encontramos varios correos, para este apartado nos llama la atención los correos con asunto "me las piro", ahí el usuario afirma que tiene pensado desaparecer unos dias y tomar unas vacaciones como se ve
 a continución:
 
-![correos](../captura/P12-correo-msj.png) 
+![correos](../capturas/P12-correo-msj.png) 
 Confirmamos el mensaje con su firma "Ri", abreviación de Richard.
 
 Para localizar como pensaba llegar y a donde debemos volver a recurrir al artifact de "Web History" dentro de la herramienta Autopsy versión 4.23.1.
-![historia](../captura/P13-historial-viaje.png)
+![historia](../capturas/P13-historial-viaje.png)
 
 Aqui podemos ver búsquedas de la plataforma de viajes de vueling para realizar el viaje. También se revela que el usuario pretende ir tanto a Las Palmas de Gran Canaria como a alguna ciudad europea, estos dos destinos
 coinciden con lo hablado en el correo, primero iba a desaparecer un tiempo y luego iba a irse de vacaciones.
