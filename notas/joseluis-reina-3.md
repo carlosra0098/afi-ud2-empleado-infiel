@@ -114,7 +114,7 @@ de esta forma sabemos si antes de recibir la imagen se realizaron cambios.
 **MD5:** \
 Para verificar el MD5 usamos el comando ``certutil -hashfile "ruta de la imagen" MD5`` dentro de powershell para generar el mismo, dando como resultado:
 
-![MD5](../capturas/P1-ME5)
+![MD5](../capturas/P1-ME5.png)
 
 ```
 MD5 dado por el encargo: dfdfba2231e3fa409676b1b737474208
@@ -126,7 +126,7 @@ donde esta el problema.
 **SHA-1:** \
 Identificamos el SHA-1 mediante el comando en powershell ``certutil -hashfile "ruta de la imagen" SHA1``, como podemos ver en la captura adjunta:
 
-![SHA-1](../capturas/P2-SHA-1)
+![SHA-1](../capturas/P2-SHA-1.png)
 
 ```
 SHA-1 dado por el encargo: f476a81089a10f9d5393aa8c2f8bbccdb87f7d3c
@@ -137,7 +137,7 @@ A diferencia del MD5 esta vez ambos son idénticos, lo que nos lleva a pensar qu
 **SHA-256:** \
 En windows podemos usar el comando ``certutil -hashfile "ruta de la imagen" SHA256`` para realizar el SHA-256 de la misma, como se ve en la siguiente captura:
 
-![SHA-256](../capturas/P3-SHA-256)
+![SHA-256](../capturas/P3-SHA-256.png)
 
 ```
 SHA-256 dado por el encargo: 66d6ee7a61ea7a986e8f6bb54b9986f79d95b5a0278bef86678ed42ace320d96
@@ -149,7 +149,7 @@ Además una vez terminemos de trabajar con la misma, podemos volver a realizar e
 
 ### Qué usuario usaba Richard en el equipo y cuándo inició sesión por última vez.
 A las **21:47 UTC+1 Madrid/Europa** localizamos usando el análisis de resultado "OS Accounts" dentro de la herramienta Autopsy versión 4.23.1 para localizar el nombre del usuario del dispositivo:
-![hallazgo-nombre-usuario](../capturas/P4-nombre-usuario)
+![hallazgo-nombre-usuario](../capturas/P4-nombre-usuario.png)
 
 En la captura vemos como el directorio del disco duro revela el nombre del usuario que tiene la sesión iniciada como "richard", además de verificar que el login del sistema corresponde al mismo.
 
@@ -158,14 +158,14 @@ En la captura vemos como el directorio del disco duro revela el nombre del usuar
 ### El nombre del equipo y la versión del sistema operativo.
 A las **22:27 UTC+1 Madrid/Europa** localizamos la información gracias al Data Artifact de "Operating System Information" dentro de la herramienta Autopsy versión 4.23.1:
 
-![hallazgo-sistema-operativo](../capturas/P5-nombre-sistema-operativo)
+![hallazgo-sistema-operativo](../capturas/P5-nombre-sistema-operativo.png)
 Como podemos localizar en la imagen, el sistema operativo tiene el nombre de "LADRONERA" y el sistema operativo que usa es Windows 10 Pro Education N. Además podemos corroborar que el dueño de este sistema es el usuario Richard.
 
 ### Si conectó alguna memoria USB, cuál y cuándo.
 
 A las **23:26 UTC+1 Madrid/Europa** mediante el artifacts "USB Device Attached" dentro de la herramienta Autopsy versión 4.23.1, encontramos lo siguiente:
 
-![hallazgo-usb](../captura/P6-datos-usb)
+![hallazgo-usb](../captura/P6-datos-usb.png)
 
 Los datos que encontramos son:
 - Fabricante: Kingston Technology
@@ -181,20 +181,20 @@ A las **23:47 UTC+1 Madrid/Europa** usamos para realizar esta búsqueda el artif
 
 Al no facilitarnos el horario de trabajo del usuario, no podemos identificar con seguridad si el usuario realiza actividades personales en ese horario.
 
-![horario](../captura/P7-horario)
+![horario](../captura/P7-horario.png)
 
 Podemos observar que el usuario "Richard" hace búsquedas con respecto a su trabajo por lo que mediante esto interpretamos su horario de trabajo de 1 de la tarde a 1 de la mañana aproximadamente. 
 Teniendo en cuenta lo anterior, vemos que no usa el usuario "Richard" para búsquedas personales pero si localizamos estas dentro del usuario "Default"
 
-![historial](../captura/P8-historial) 
+![historial](../captura/P8-historial.png) 
 
 Aqui localizamos que el usuario realiza búsquedas sobre futbol y deportes, presuntamente en horario de trabajo como mencionamos antes sobre su horario.
 
-![historial](../captura/P9-historial-musica) 
+![historial](../captura/P9-historial-musica.png) 
 
 Mediante esta otra captura podemos ver como usa el usuario "Default" para búsquedas de música, al igual que antes, en presunto horario de trabajo.
 
-![historial](../captura/P10-historial-pelis) 
+![historial](../captura/P10-historial-pelis.png) 
 
 De la misma forma podemos ver búsquedas de películas en el usuario "Default".
 
@@ -205,15 +205,15 @@ debería de ser compartido por la empresa.
 
 A las **00:30 UTC+1 Madrid/Europa** usamos el artifact "E-mail Messages" dentro de la herramienta Autopsy versión 4.23.1.
 
-![correos](../captura/P11-correo-melaspiro) 
+![correos](../captura/P11-correo-melaspiro.png) 
 Dentro del artifact encontramos varios correos, para este apartado nos llama la atención los correos con asunto "me las piro", ahí el usuario afirma que tiene pensado desaparecer unos dias y tomar unas vacaciones como se ve
 a continución:
 
-![correos](../captura/P12-correo-msj) 
+![correos](../captura/P12-correo-msj.png) 
 Confirmamos el mensaje con su firma "Ri", abreviación de Richard.
 
 Para localizar como pensaba llegar y a donde debemos volver a recurrir al artifact de "Web History" dentro de la herramienta Autopsy versión 4.23.1.
-![historia](../captura/P13-historial-viaje)
+![historia](../captura/P13-historial-viaje.png)
 
 Aqui podemos ver búsquedas de la plataforma de viajes de vueling para realizar el viaje. También se revela que el usuario pretende ir tanto a Las Palmas de Gran Canaria como a alguna ciudad europea, estos dos destinos
 coinciden con lo hablado en el correo, primero iba a desaparecer un tiempo y luego iba a irse de vacaciones.
