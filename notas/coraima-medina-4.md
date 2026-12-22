@@ -117,15 +117,15 @@ Lo contrasté con lo que Windows tiene apuntado sobre sí mismo, y coincide.
 
 Autopsy muestra tres dispositivos. Los miré uno por uno, porque no todo lo que aparece ahí es una memoria.
 
-![conector interno](../capturas/14-usb1.png)
+![conector interno](../capturas/usb1.png)
 
 *Captura 14. El primero es una pieza interna del ordenador.*
 
-![memoria Kingston](../capturas/15-usb2.png)
+![memoria Kingston](../capturas/usb2.png)
 
 *Captura 15. El segundo sí es una memoria USB, de la marca Kingston.*
 
-![ratón virtual](../capturas/16-usb3.png)
+![ratón virtual](../capturas/usb3.png)
 
 *Captura 16. El tercero es un ratón simulado por el programa VirtualBox.*
 
@@ -133,19 +133,19 @@ Ese tercer dispositivo es curioso: indica que este Windows funcionaba dentro de 
 
 Busqué la Kingston en los archivos de Windows para confirmar las fechas. Es la misma memoria, porque el número de serie coincide.
 
-![registro de la memoria](../capturas/17-usb-encontrado.png)
+![registro de la memoria](../capturas/usb-encontrado.png)
 
 *Captura 17. La única memoria USB que Windows recuerda.*
 
-![primera conexión](../capturas/18-usb0064.png)
+![primera conexión](../capturas/usb0064.png)
 
 *Captura 18. Fecha en que se instaló.*
 
-![última conexión](../capturas/19-usb0066.png)
+![última conexión](../capturas/usb0066.png)
 
 *Captura 19. Fecha de la última conexión.*
 
-![desconexión sin datos](../capturas/20-usb0067.png)
+![desconexión sin datos](../capturas/usb0067.png)
 
 *Captura 20. El hueco donde iría la fecha de retirada, vacío.*
 
@@ -155,15 +155,15 @@ Busqué la Kingston en los archivos de Windows para confirmar las fechas. Es la 
 
 Abrí la lista de búsquedas en internet y la ordené por fecha para seguirla como una historia.
 
-![primeras búsquedas](../capturas/21-websearch.png)
+![primeras búsquedas](../capturas/websearch.png)
 
 *Captura 21. Primeras búsquedas, entre ellas «mundo deportivo».*
 
-![búsquedas de fútbol y música](../capturas/22-websearch1.png)
+![búsquedas de fútbol y música](../capturas/websearch1.png)
 
 *Captura 22. Búsquedas de fútbol, heavy metal y rock clásico.*
 
-![últimas búsquedas](../capturas/23-websearch2.png)
+![últimas búsquedas](../capturas/websearch2.png)
 
 *Captura 23. Últimas búsquedas, con más rock y una película.*
 
@@ -190,13 +190,13 @@ La pista está en dos correos que Richard envió a un conocido, Phy, con el asun
 
 En el primero, de madrugada, dice que se va antes que nadie, que tiene una oferta muy buena y que quiere tomarse unas vacaciones.
 
-![primer correo a Phy](../capturas/24-salida.png)
+![primer correo a Phy](../capturas/salida.png)
 
 *Captura 24. Primer correo, 22 de febrero a la 01:40.*
 
 En el segundo, ya por la tarde, cuenta que acaba de decírselo a su jefe y que discutieron. Añade que va a desaparecer unos días, que después se irá de vacaciones y que cree tener algo arreglado para la vuelta.
 
-![segundo correo a Phy](../capturas/25-salida1.png)
+![segundo correo a Phy](../capturas/salida1.png)
 
 *Captura 25. Segundo correo, 22 de febrero a las 15:25.*
 
@@ -206,33 +206,33 @@ En el segundo, ya por la tarde, cuenta que acaba de decírselo a su jefe y que d
 
 Windows guarda una lista de los programas que se abren al iniciar sesión. En la de Richard hay tres: Opera, OneDrive y Edge. Los dos últimos son de Microsoft, así que el que buscaba es **Opera**.
 
-![programas que se abren solos](../capturas/26-run.png)
+![programas que se abren solos](../capturas/run.png)
 
 *Captura 26. Programas que se abren al iniciar sesión.*
 
 Miré también la lista de programas que se abren una sola vez, y está vacía.
 
-![lista de un solo uso](../capturas/27-runone.png)
+![lista de un solo uso](../capturas/runone.png)
 
 *Captura 27. Lista de programas de un solo uso, sin nada dentro.*
 
 Después comprobé que Opera estaba de verdad en el disco. Encontré su carpeta dentro de la de Richard, creada el 20 de febrero de 2023.
 
-![archivos de Opera](../capturas/28-opera-filemetadata.png)
+![archivos de Opera](../capturas/opera-filemetadata.png)
 
 *Captura 28. Opera instalado en la carpeta de Richard.*
 
-![datos relacionados con Opera](../capturas/29-opera-dataartifact.png)
+![datos relacionados con Opera](../capturas/opera-dataartifact.png)
 
 *Captura 29. Autopsy relaciona ese archivo con otros datos del disco.*
 
 Por último busqué más rastros. Aparecen complementos propios de Opera, mientras que en la lista de perfiles solo sale Edge.
 
-![complementos de Opera](../capturas/30-dataartifacts-opera.png)
+![complementos de Opera](../capturas/dataartifacts-opera.png)
 
 *Captura 30. Complementos de Opera.*
 
-![perfiles de navegador](../capturas/31-dataartifacts-profiles.png)
+![perfiles de navegador](../capturas/dataartifacts-profiles.png)
 
 *Captura 31. Lista de perfiles de navegador, donde solo aparece Edge.*
 
