@@ -93,6 +93,8 @@
 
 ### Integridad de la imagen
 
+| Campo | Valor |
+|---|---|
 | Ruta completa | `F:\traidor.img\traidor.img` |
 | Contenido | Copia del disco que se ha analizado. El SHA-1 calculado coincide con el que facilitó el cliente. |
 | Hora Creación | No aparece en la captura |
@@ -109,6 +111,8 @@
 
 ### Usuario del equipo y último inicio de sesión
 
+| Campo | Valor |
+|---|---|
 | Ruta completa | `/img_traidor.img/vol_vol3/Windows/System32/config/SAM` |
 | Contenido | Cuenta **richard**, con carpeta personal C:/Users/Richard. Su último inicio de sesión fue el **2023-02-22 a las 14:55:18 CET**. El registro de eventos de Windows marca la misma hora. |
 | Hora Creación | 2019-12-07 10:03:44 CET |
@@ -124,6 +128,8 @@
 
 ### Nombre del equipo y versión de Windows
 
+| Campo | Valor |
+|---|---|
 | Ruta completa | `/img_traidor.img/vol_vol3/Windows/System32/config/SOFTWARE` |
 | Contenido | El equipo se llama **LADRONERA** y tiene **Windows 10 Pro Education N**, versión 22H2, a nombre de Richard. |
 | Hora Creación | 2019-12-07 10:03:44 CET |
@@ -136,6 +142,8 @@
 
 ### Memoria USB conectada
 
+| Campo | Valor |
+|---|---|
 | Ruta completa | `/img_traidor.img/vol_vol3/Windows/System32/config/SYSTEM` |
 | Contenido | **Kingston DataTraveler 3.0**, número de serie 002618525C8EF0B0E87D2853. Primera conexión: **2023-02-20 a las 21:09:49 CET**. Última conexión: **2023-02-22 a las 01:27:42 CET**. |
 | Hora Creación | 2023-02-20 21:09:49 CET (primera conexión de la memoria) |
@@ -150,6 +158,8 @@
 
 ### Búsquedas personales de fútbol, rock y películas
 
+| Campo | Valor |
+|---|---|
 | Ruta completa | Historiales `History` (Opera) y `places.sqlite` (Firefox); la captura solo muestra el nombre del archivo |
 | Contenido | Búsquedas de ocio hechas desde el equipo (hora CET): Fútbol: «mundo deportivo» (2023-02-20 19:43:30), «barsa» (2023-02-21 14:13:47), «spider cule» (2023-02-21 14:29:31) y «elmundo deportivo» (2023-02-22 00:19:55). Rock: «heavy metal classics» (2023-02-20 23:55:59), «classic rock playlist 60s 70s and 80s and 90s» (2023-02-22 01:09:14), «rock songs» (2023-02-22 15:11:19) y «rock playlist» (2023-02-22 15:11:26). Películas: «trabajo basura español download» (2023-02-22 15:29:30). |
 | Hora Creación | No aparece en la captura |
@@ -163,6 +173,8 @@
 
 ### Primer correo «Me las piro»
 
+| Campo | Valor |
+|---|---|
 | Ruta completa | Carpeta de correo `/imap.gmail.com/[Gmail]/Enviados` |
 | Contenido | Enviado el **2023-02-22 a las 01:40:17 CET** de proba1.seguridade@gmail.com a phy.reg@gmail.com. Richard cuenta que se va de la empresa, que tiene una oferta y que quiere tomarse unas vacaciones. |
 | Hora Creación | 2023-02-22 01:40:17 CET (hora de envío del correo) |
@@ -174,6 +186,8 @@
 
 ### Segundo correo «Me las piro»
 
+| Campo | Valor |
+|---|---|
 | Ruta completa | Carpeta de correo `/imap.gmail.com/[Gmail]/Enviados` |
 | Contenido | Enviado el **2023-02-22 a las 15:25:57 CET** de proba1.seguridade@gmail.com a phy.reg@gmail.com. Richard cuenta que ya se lo ha dicho a su jefe, que desaparecerá unos días y que después se irá de vacaciones. El remitente figura como Richard Eduardo Warner. |
 | Hora Creación | 2023-02-22 15:25:57 CET (hora de envío del correo) |
@@ -187,6 +201,8 @@
 
 ### Opera se abre al iniciar sesión
 
+| Campo | Valor |
+|---|---|
 | Ruta completa | `/img_traidor.img/vol_vol3/Users/Richard/NTUSER.DAT` |
 | Contenido | La lista de programas que se abren solos en la cuenta de Richard incluye **Opera Stable**. Los otros dos, OneDrive y Edge, son de Microsoft. |
 | Hora Creación | 2023-02-20 19:33:01 CET |
@@ -199,6 +215,8 @@
 
 ### Opera instalado en el equipo
 
+| Campo | Valor |
+|---|---|
 | Ruta completa | `/img_traidor.img/vol_vol3/Users/Richard/AppData/Local/Programs/Opera/launcher.exe` |
 | Contenido | Programa que abre el navegador **Opera**. Es el mismo archivo al que apunta la lista de inicio del hallazgo anterior. |
 | Hora Creación | 2023-02-20 19:42:09 CET |
@@ -211,6 +229,8 @@
 
 ### Correo «Cambios»: oferta a Tom
 
+| Campo | Valor |
+|---|---|
 | Ruta completa | Carpeta de correo `/imap.gmail.com/[Gmail]/Enviados` |
 | Contenido | Enviado el **2023-02-22 a las 00:58:55 CET** de proba1.seguridade@gmail.com a proba2.seguridade@gmail.com. Richard ofrece una muestra a Tom, pide el dinero para el día siguiente y un contrato listo para firmar. |
 | Hora Creación | 2023-02-22 00:58:55 CET (hora de envío del correo) |
@@ -222,6 +242,8 @@
 
 ### Correo «material»: enlace y petición de pago
 
+| Campo | Valor |
+|---|---|
 | Ruta completa | Carpeta de correo `/imap.gmail.com/[Gmail]/Enviados` |
 | Contenido | Enviado el **2023-02-22 a las 15:06:09 CET** de proba1.seguridade@gmail.com a proba2.seguridade@gmail.com. Incluye un enlace de Google Drive protegido con contraseña y una dirección de bitcoin para el pago. |
 | Hora Creación | 2023-02-22 15:06:09 CET (hora de envío del correo) |
@@ -233,6 +255,8 @@
 
 ### Correo «Re: material»: posible contraseña
 
+| Campo | Valor |
+|---|---|
 | Ruta completa | Carpeta de correo `/imap.gmail.com/[Gmail]/Enviados` |
 | Contenido | Enviado el **2023-02-22 a las 15:10:23 CET** de proba1.seguridade@gmail.com a proba2.seguridade@gmail.com. Contiene un texto corto que parece ser la contraseña del archivo compartido. |
 | Hora Creación | 2023-02-22 15:10:23 CET (hora de envío del correo) |
@@ -244,6 +268,8 @@
 
 ### Busquedas de Booking
 
+| Campo | Valor |
+|---|---|
 | ruta | C:\Users\Richard\AppData\Roaming\Opera Software\Operate Stable\ History |
 | contenido | Busquedas de Booking |
 | Hora creación | 2023-02-22 19:42:16 CET |
@@ -255,6 +281,8 @@
 
 ### Acceso desde disco externo E
 
+| Campo | Valor |
+|---|---|
 | ruta | C:/Users/Richard/AppData/Local/Microsoft/Windows/WebCache/WebCacheV01.dat |
 | contenido | Acceso desde disco externo E |
 | Hora creación | 2023-02-20 19:33:53 CET |
@@ -266,6 +294,8 @@
 
 ### Email Negociación
 
+| Campo | Valor |
+|---|---|
 | ruta | C:/Users/Richard/AppData/Roaming/Thunderbird/Profiles/tvtlv94f.default-release/ImapMail/imap.gmail.com/[Gmail].sbd/Todos |
 | contenido | Email Negociación |
 | Hora creación | 2023-02-20 20:49:31 CET |
@@ -277,6 +307,8 @@
 
 ### Email Cambios
 
+| Campo | Valor |
+|---|---|
 | ruta | C:/Users/Richard/AppData/Roaming/Thunderbird/Profiles/tvtlv94f.default-release/ImapMail/imap.gmail.com/[Gmail].sbd/Todos |
 | contenido | Email Cambios |
 | Hora creación | 2023-02-20 20:49:31 CET |
@@ -288,6 +320,8 @@
 
 ### Colmena SAM
 
+| Campo | Valor |
+|---|---|
 | ruta | C:/Windows/System32/config/SAM |
 | contenido | Colmena SAM |
 | Hora creación | 2019-12-07 10:03:44 CET |
@@ -299,6 +333,8 @@
 
 ### Busquedas de Deportes
 
+| Campo | Valor |
+|---|---|
 | ruta | C:\Users\Richard\AppData\Roaming\Opera Software\Operate Stable\ History |
 | contenido | Busquedas de Deportes |
 | Hora creación | 2023-02-22 19:42:16 CET |
@@ -310,6 +346,8 @@
 
 ### Drive
 
+| Campo | Valor |
+|---|---|
 | ruta | C:\Users\Richard\AppData\Roaming\Opera Software\Operate Stable\ History |
 | contenido | Drive |
 | Hora creación | 2023-02-22 19:42:16 CET |
@@ -321,6 +359,8 @@
 
 ### Música
 
+| Campo | Valor |
+|---|---|
 | ruta | C:\Users\Richard\AppData\Roaming\Opera Software\Operate Stable\ History |
 | contenido | Música |
 | Hora creación | 2023-02-22 19:42:16 CET |
@@ -332,6 +372,8 @@
 
 ### Peliculas
 
+| Campo | Valor |
+|---|---|
 | ruta | C:/Users/Richard/AppData/Roaming/Mozilla/Firefox/Profiles/mt13hmmn.default-release/places.sqlite |
 | contenido | Peliculas |
 | Hora creación | 2023-02-20 19:51:56 CET |
@@ -343,6 +385,8 @@
 
 ### Información USB conectado
 
+| Campo | Valor |
+|---|---|
 | ruta | C:/Windows/System32/config/SYSTEM |
 | contenido | Información USB conectado |
 | Hora creación | 2019-12-07 10:03:44 CET |
