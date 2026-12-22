@@ -114,7 +114,7 @@ de esta forma sabemos si antes de recibir la imagen se realizaron cambios.
 **MD5:** \
 Para verificar el MD5 usamos el comando ``certutil -hashfile "ruta de la imagen" MD5`` dentro de powershell para generar el mismo, dando como resultado:
 
-![MD5](../capturas/P1-ME5.png)
+![MD5](../capturas/P1-MD5.png)
 
 ```
 MD5 dado por el encargo: dfdfba2231e3fa409676b1b737474208
