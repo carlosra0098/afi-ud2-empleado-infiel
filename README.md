@@ -8,12 +8,12 @@
 
 ## Enlaces:
 ### Cuadernos:
--
--
--
--
+- Esteban: https://github.com/carlosra0098/afi-ud2-empleado-infiel/blob/main/notas/esteban-altero-1.md
+- Carlos: https://github.com/carlosra0098/afi-ud2-empleado-infiel/blob/main/notas/carlos-ramos-2.md
+- Jose Luis: https://github.com/carlosra0098/afi-ud2-empleado-infiel/blob/main/notas/joseluis-reina-3.md
+- Coraima: https://github.com/carlosra0098/afi-ud2-empleado-infiel/blob/main/notas/coraima-medina-4.md
 
 
-- **Capturas:**
+- **Capturas:** https://github.com/carlosra0098/afi-ud2-empleado-infiel/tree/main/capturas
 - **Informe:**
-- **Anexo de hallazgos:**
+- **Anexo de hallazgos:** https://github.com/carlosra0098/afi-ud2-empleado-infiel/blob/main/anexo-hallazgos.md
