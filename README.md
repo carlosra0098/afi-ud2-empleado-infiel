@@ -17,3 +17,4 @@
 - **Capturas:** https://github.com/carlosra0098/afi-ud2-empleado-infiel/tree/main/capturas
 - **Informe:**
 - **Anexo de hallazgos:** https://github.com/carlosra0098/afi-ud2-empleado-infiel/blob/main/anexo-hallazgos.md
+- **Registro de Custodia:** https://github.com/carlosra0098/afi-ud2-empleado-infiel/blob/main/registro-custodia.pdf
