@@ -226,4 +226,17 @@ Llegamos a la conclusión de que Richard planeaba desaparecer un tiempo en Las P
 
 ### Si tenía configurado algún navegador, aparte de los de Microsoft, que se abriera solo al iniciar sesión.
 
+A las **15:02 UTC+1 Madrid/Europa** Mediante la herramienta Windows Register Recovery versión 3.1.3.0, usamos el archivo "NTUSER.DAT" que localizamos gracias a autopsy en la ruta ``C:/Users/Richard/NTUSER.DAT``:
+
+![navegador](../capturas/P15-startup.png)
+
+Aqui podemos observar como en el modulo StartUp Applications, el usuario tiene 3 aplicaciones que se inician a la vez que se inicia el usuario, el único que nos interesa es el navegador de Opera Stable.
+
 ### Si envió información de la empresa por correo a la competencia o a terceros.
+
+A las **15:24 UTC+1 Madrid/Europa** usando la herramienta Autopsy versión 4.23.1 volvemos a usar el artifact "E-mail Messages", en el encontramos un correo que resalta:
+
+![correos](../capturas/P16-correo-material.png)
+
+Observamos un correo enviado el último día que el usuario se conectó al sistema, en él con el asunto "material" comparte con un tal "Tom" una url que lleva a un archivo drive con contraseña, además de que pide un pago
+para revelar la contraseña. Esto nos lleva a pensar que Richard compartió a terceros archivos de los proyectos en los que trabajaba, por esa razón pide una compensación económica para compartir la clave.
