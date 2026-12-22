@@ -225,10 +225,10 @@
 | Hash | SHA-1: `F476A81089A10F9D5393AA8C2F8BBCCDB87F7D3C` |
 | Hash | SHA-256: `66D6EE7A61EA7A986E8F6BB54B9986F79D95B5A0278BEF86678ED42ACE320D9B` |
 | Hash | MD5: `DFDFBA2231E3FA409676B1B737474288` |
-| La captura | ![](capturas/01-SHA1.png) |
-| La captura | ![](capturas/02-SHA1-comprobacion.png) |
-| La captura | ![](capturas/03-SHA256-mas-comprobacion.png) |
-| La captura | ![](capturas/04-MD5.png) |
+| La captura | ![](capturas/SHA1.png) |
+| La captura | ![](capturas/SHA1-comprobacion.png) |
+| La captura | ![](capturas/SHA256-mas-comprobacion.png) |
+| La captura | ![](capturas/MD5.png) |
 
 ### Usuario del equipo y último inicio de sesión
 
@@ -241,11 +241,11 @@
 | Hora Acceso | 2023-02-22 23:00:00 CET |
 | Tamaño lógico | 65536 bytes |
 | Hash | Autopsy indica «Not calculated» |
-| La captura | ![](capturas/05-SAM-FileMetaData.png) |
-| La captura | ![](capturas/07-OS-Fecha.png) |
-| La captura | ![](capturas/08-sesion.png) |
-| La captura | ![](capturas/10-visor-eventos.png) |
-| La captura | ![](capturas/11-visor-richard.png) |
+| La captura | ![](capturas/AM-FileMetaData.png) |
+| La captura | ![](capturas/OS-Fecha.png) |
+| La captura | ![](capturas/sesion.png) |
+| La captura | ![](capturas/visor-eventos.png) |
+| La captura | ![](capturas/visor-richard.png) |
 
 ### Nombre del equipo y versión de Windows
 
@@ -258,8 +258,8 @@
 | Hora Acceso | 2023-02-22 23:00:00 CET |
 | Tamaño lógico | 72351744 bytes |
 | Hash | No aparece en la captura |
-| La captura | ![](capturas/12-version-nombreequipo.png) |
-| La captura | ![](capturas/13-Registry-versionnequipo.png) |
+| La captura | ![](capturas/version-nombreequipo.png) |
+| La captura | ![](capturas/Registry-versionnequipo.png) |
 
 ### Memoria USB conectada
 
@@ -272,10 +272,10 @@
 | Hora Acceso | 2023-02-22 01:27:42 CET (última conexión de la memoria) |
 | Tamaño lógico | No aparece en la captura |
 | Hash | No aparece en la captura |
-| La captura | ![](capturas/15-usb2.png) |
-| La captura | ![](capturas/17-usb-encontrado.png) |
-| La captura | ![](capturas/18-usb0064.png) |
-| La captura | ![](capturas/19-usb0066.png) |
+| La captura | ![](capturas/usb2.png) |
+| La captura | ![](capturas/usb-encontrado.png) |
+| La captura | ![](capturas/usb0064.png) |
+| La captura | ![](capturas/usb0066.png) |
 
 ### Búsquedas personales de fútbol, rock y películas
 
@@ -288,9 +288,9 @@
 | Hora Acceso | Del 2023-02-20 19:43:30 al 2023-02-22 15:29:30 CET (primera y última de estas búsquedas) |
 | Tamaño lógico | No aparece en la captura |
 | Hash | No aparece en la captura |
-| La captura | ![](capturas/21-websearch.png) |
-| La captura | ![](capturas/22-websearch1.png) |
-| La captura | ![](capturas/23-websearch2.png) |
+| La captura | ![](capturas/websearch.png) |
+| La captura | ![](capturas/websearch1.png) |
+| La captura | ![](capturas/websearch2.png) |
 
 ### Primer correo «Me las piro»
 
@@ -303,7 +303,7 @@
 | Hora Acceso | No aparece en la captura |
 | Tamaño lógico | No aparece en la captura |
 | Hash | No aparece en la captura |
-| La captura | ![](capturas/24-salida.png) |
+| La captura | ![](capturas/salida.png) |
 
 ### Segundo correo «Me las piro»
 
@@ -316,9 +316,9 @@
 | Hora Acceso | No aparece en la captura |
 | Tamaño lógico | No aparece en la captura |
 | Hash | No aparece en la captura |
-| La captura | ![](capturas/25-salida1.png) |
-| La captura | ![](capturas/37-mail3.png) |
-| La captura | ![](capturas/38-mail4.png) |
+| La captura | ![](capturas/salida1.png) |
+| La captura | ![](capturas/mail3.png) |
+| La captura | ![](capturas/mail4.png) |
 
 ### Opera se abre al iniciar sesión
 
@@ -346,7 +346,7 @@
 | Tamaño lógico | 2635208 bytes |
 | Hash | MD5: `5cb367763221dbd12ccebb135df39901` |
 | Hash | SHA-256: `2041f38a5e4293dcc077a9b47f0057d7cfb68db5acd4f0788e00df058ba4cca2` |
-| La captura | ![](capturas/28-opera-filemetadata.png) |
+| La captura | ![](capturas/opera-filemetadata.png) |
 
 ### Correo «Cambios»: oferta a Tom
 
@@ -359,7 +359,7 @@
 | Hora Acceso | No aparece en la captura |
 | Tamaño lógico | No aparece en la captura |
 | Hash | No aparece en la captura |
-| La captura | ![](capturas/33-mail2.png) |
+| La captura | ![](capturas/mail2.png) |
 
 ### Correo «material»: enlace y petición de pago
 
@@ -372,7 +372,7 @@
 | Hora Acceso | No aparece en la captura |
 | Tamaño lógico | No aparece en la captura |
 | Hash | No aparece en la captura |
-| La captura | ![](capturas/35-mail6.png) |
+| La captura | ![](capturas/mail6.png) |
 
 ### Correo «Re: material»: posible contraseña
 
@@ -385,7 +385,7 @@
 | Hora Acceso | No aparece en la captura |
 | Tamaño lógico | No aparece en la captura |
 | Hash | No aparece en la captura |
-| La captura | ![](capturas/36-mail7.png) |
+| La captura | ![](capturas/mail7.png) |
 
 ### Busquedas de Booking
 
