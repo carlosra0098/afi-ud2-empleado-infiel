@@ -23,25 +23,25 @@ Lo primero fue comprobar que trabajaba con la misma copia que entregó el client
 
 Abrí la carpeta donde tenía la copia y pedí al ordenador que calculara la huella. Tardó un rato, porque son 50 GB.
 
-![primera huella de la copia](capturas/01-SHA1.png)
+![primera huella de la copia](../capturas/01-SHA1.png)
 
 *Captura 1. La copia del disco y su primera huella.*
 
 Después, en vez de comparar los números a ojo, dejé que lo hiciera el propio ordenador. Contestó «True», es decir, que son iguales.
 
-![comparación de la huella](capturas/02-SHA1-comprobacion.png)
+![comparación de la huella](../capturas/02-SHA1-comprobacion.png)
 
 *Captura 2. La comparación da un resultado correcto.*
 
 Calculé también una segunda huella con otro método y la repetí para ver que siempre salía lo mismo.
 
-![segunda huella](capturas/03-SHA256-mas-comprobacion.png)
+![segunda huella](../capturas/03-SHA256-mas-comprobacion.png)
 
 *Captura 3. Segunda huella, calculada dos veces con el mismo resultado.*
 
 Y una tercera, para dejar las tres anotadas.
 
-![tercera huella](capturas/04-MD5.png)
+![tercera huella](../capturas/04-MD5.png)
 
 *Captura 4. Tercera huella de la copia.*
 
@@ -53,13 +53,13 @@ Abrí la copia con Autopsy, un programa que permite mirar un disco por dentro si
 
 El primero guarda las cuentas de usuario del ordenador. Lo encontré dentro de la carpeta de Windows.
 
-![archivo de cuentas de usuario](capturas/05-SAM-FileMetaData.png)
+![archivo de cuentas de usuario](../capturas/05-SAM-FileMetaData.png)
 
 *Captura 5. El archivo donde Windows guarda las cuentas.*
 
 El segundo está en la carpeta personal de Richard y guarda sus preferencias y parte de su actividad.
 
-![archivo personal de Richard](capturas/06-NTuser-filemetadata.png)
+![archivo personal de Richard](../capturas/06-NTuser-filemetadata.png)
 
 *Captura 6. El archivo con la configuración de Richard.*
 
@@ -69,29 +69,29 @@ Saqué una copia de estos archivos para abrirlos con otro programa, Registry Exp
 
 En Autopsy abrí la lista de cuentas. Casi todas son del propio Windows; la única con nombre de persona es la de **Richard**.
 
-![cuentas del ordenador](capturas/07-OS-Fecha.png)
+![cuentas del ordenador](../capturas/07-OS-Fecha.png)
 
 *Captura 7. La cuenta de Richard y su carpeta personal.*
 
 Luego busqué esa misma cuenta en el archivo que había sacado antes, donde Windows apunta la fecha de la última entrada.
 
-![ficha de la cuenta de Richard](capturas/08-sesion.png)
+![ficha de la cuenta de Richard](../capturas/08-sesion.png)
 
 *Captura 8. La ficha de la cuenta de Richard.*
 
-![la misma ficha con otro archivo abierto](capturas/09-SAM-fecha.png)
+![la misma ficha con otro archivo abierto](../capturas/09-SAM-fecha.png)
 
 *Captura 9. La misma ficha, ya con otro archivo de Windows abierto al lado.*
 
 Para confirmarlo miré el diario de Windows, donde queda escrito cada inicio de sesión. Filtré la lista para ver solo las entradas correctas y busqué la de esa hora.
 
-![lista de inicios de sesión](capturas/10-visor-eventos.png)
+![lista de inicios de sesión](../capturas/10-visor-eventos.png)
 
 *Captura 10. Inicios de sesión del 22 de febrero.*
 
 Al abrirla se ve el nombre de Richard y que entró directamente en el ordenador, no a distancia.
 
-![detalle del inicio de sesión](capturas/11-visor-richard.png)
+![detalle del inicio de sesión](../capturas/11-visor-richard.png)
 
 *Captura 11. Detalle del inicio de sesión de Richard.*
 
@@ -101,13 +101,13 @@ Al abrirla se ve el nombre de Richard y que entró directamente en el ordenador,
 
 Este dato lo da Autopsy directamente, en el apartado de información del sistema.
 
-![información del sistema](capturas/12-version-nombreequipo.png)
+![información del sistema](../capturas/12-version-nombreequipo.png)
 
 *Captura 12. Nombre del ordenador, versión de Windows y propietario.*
 
 Lo contrasté con lo que Windows tiene apuntado sobre sí mismo, y coincide.
 
-![versión de Windows](capturas/13-Registry-versionnequipo.png)
+![versión de Windows](../capturas/13-Registry-versionnequipo.png)
 
 *Captura 13. Los mismos datos vistos desde los archivos de Windows.*
 
@@ -117,15 +117,15 @@ Lo contrasté con lo que Windows tiene apuntado sobre sí mismo, y coincide.
 
 Autopsy muestra tres dispositivos. Los miré uno por uno, porque no todo lo que aparece ahí es una memoria.
 
-![conector interno](capturas/14-usb1.png)
+![conector interno](../capturas/14-usb1.png)
 
 *Captura 14. El primero es una pieza interna del ordenador.*
 
-![memoria Kingston](capturas/15-usb2.png)
+![memoria Kingston](../capturas/15-usb2.png)
 
 *Captura 15. El segundo sí es una memoria USB, de la marca Kingston.*
 
-![ratón virtual](capturas/16-usb3.png)
+![ratón virtual](../capturas/16-usb3.png)
 
 *Captura 16. El tercero es un ratón simulado por el programa VirtualBox.*
 
@@ -133,19 +133,19 @@ Ese tercer dispositivo es curioso: indica que este Windows funcionaba dentro de 
 
 Busqué la Kingston en los archivos de Windows para confirmar las fechas. Es la misma memoria, porque el número de serie coincide.
 
-![registro de la memoria](capturas/17-usb-encontrado.png)
+![registro de la memoria](../capturas/17-usb-encontrado.png)
 
 *Captura 17. La única memoria USB que Windows recuerda.*
 
-![primera conexión](capturas/18-usb0064.png)
+![primera conexión](../capturas/18-usb0064.png)
 
 *Captura 18. Fecha en que se instaló.*
 
-![última conexión](capturas/19-usb0066.png)
+![última conexión](../capturas/19-usb0066.png)
 
 *Captura 19. Fecha de la última conexión.*
 
-![desconexión sin datos](capturas/20-usb0067.png)
+![desconexión sin datos](../capturas/20-usb0067.png)
 
 *Captura 20. El hueco donde iría la fecha de retirada, vacío.*
 
@@ -155,15 +155,15 @@ Busqué la Kingston en los archivos de Windows para confirmar las fechas. Es la 
 
 Abrí la lista de búsquedas en internet y la ordené por fecha para seguirla como una historia.
 
-![primeras búsquedas](capturas/21-websearch.png)
+![primeras búsquedas](../capturas/21-websearch.png)
 
 *Captura 21. Primeras búsquedas, entre ellas «mundo deportivo».*
 
-![búsquedas de fútbol y música](capturas/22-websearch1.png)
+![búsquedas de fútbol y música](../capturas/22-websearch1.png)
 
 *Captura 22. Búsquedas de fútbol, heavy metal y rock clásico.*
 
-![últimas búsquedas](capturas/23-websearch2.png)
+![últimas búsquedas](../capturas/23-websearch2.png)
 
 *Captura 23. Últimas búsquedas, con más rock y una película.*
 
@@ -190,13 +190,13 @@ La pista está en dos correos que Richard envió a un conocido, Phy, con el asun
 
 En el primero, de madrugada, dice que se va antes que nadie, que tiene una oferta muy buena y que quiere tomarse unas vacaciones.
 
-![primer correo a Phy](capturas/24-salida.png)
+![primer correo a Phy](../capturas/24-salida.png)
 
 *Captura 24. Primer correo, 22 de febrero a la 01:40.*
 
 En el segundo, ya por la tarde, cuenta que acaba de decírselo a su jefe y que discutieron. Añade que va a desaparecer unos días, que después se irá de vacaciones y que cree tener algo arreglado para la vuelta.
 
-![segundo correo a Phy](capturas/25-salida1.png)
+![segundo correo a Phy](../capturas/25-salida1.png)
 
 *Captura 25. Segundo correo, 22 de febrero a las 15:25.*
 
@@ -206,33 +206,33 @@ En el segundo, ya por la tarde, cuenta que acaba de decírselo a su jefe y que d
 
 Windows guarda una lista de los programas que se abren al iniciar sesión. En la de Richard hay tres: Opera, OneDrive y Edge. Los dos últimos son de Microsoft, así que el que buscaba es **Opera**.
 
-![programas que se abren solos](capturas/26-run.png)
+![programas que se abren solos](../capturas/26-run.png)
 
 *Captura 26. Programas que se abren al iniciar sesión.*
 
 Miré también la lista de programas que se abren una sola vez, y está vacía.
 
-![lista de un solo uso](capturas/27-runone.png)
+![lista de un solo uso](../capturas/27-runone.png)
 
 *Captura 27. Lista de programas de un solo uso, sin nada dentro.*
 
 Después comprobé que Opera estaba de verdad en el disco. Encontré su carpeta dentro de la de Richard, creada el 20 de febrero de 2023.
 
-![archivos de Opera](capturas/28-opera-filemetadata.png)
+![archivos de Opera](../capturas/28-opera-filemetadata.png)
 
 *Captura 28. Opera instalado en la carpeta de Richard.*
 
-![datos relacionados con Opera](capturas/29-opera-dataartifact.png)
+![datos relacionados con Opera](../capturas/29-opera-dataartifact.png)
 
 *Captura 29. Autopsy relaciona ese archivo con otros datos del disco.*
 
 Por último busqué más rastros. Aparecen complementos propios de Opera, mientras que en la lista de perfiles solo sale Edge.
 
-![complementos de Opera](capturas/30-dataartifacts-opera.png)
+![complementos de Opera](../capturas/30-dataartifacts-opera.png)
 
 *Captura 30. Complementos de Opera.*
 
-![perfiles de navegador](capturas/31-dataartifacts-profiles.png)
+![perfiles de navegador](../capturas/31-dataartifacts-profiles.png)
 
 *Captura 31. Lista de perfiles de navegador, donde solo aparece Edge.*
 
@@ -242,31 +242,31 @@ Por último busqué más rastros. Aparecen complementos propios de Opera, mientr
 
 Esta es la parte más importante del caso. Abrí la carpeta de correos enviados y vi varios mensajes a un tal Tom.
 
-![correos enviados](capturas/32-mail1.png)
+![correos enviados](../capturas/32-mail1.png)
 
 *Captura 32. Correos enviados por Richard.*
 
 En el correo «Cambios», Richard dice que pueden llegar a un acuerdo. Ofrece mandar una muestra, pide el dinero para el día siguiente y un contrato listo para firmar.
 
-![correo Cambios](capturas/33-mail2.png)
+![correo Cambios](../capturas/33-mail2.png)
 
 *Captura 33. La oferta a Tom, 22 de febrero a las 00:58.*
 
 Ocho minutos después le escribe otra vez.
 
-![siguiente correo a Tom](capturas/34-mail5.png)
+![siguiente correo a Tom](../capturas/34-mail5.png)
 
 *Captura 34. Las dos cuentas de correo de la conversación.*
 
 Por la tarde le envía un enlace para descargar «el material». Le avisa de que está protegido y de que le dará la contraseña cuando reciba el dinero, que pide en bitcoin.
 
-![correo con el enlace](capturas/35-mail6.png)
+![correo con el enlace](../capturas/35-mail6.png)
 
 *Captura 35. El enlace y la petición de pago, 22 de febrero a las 15:06.*
 
 Cuatro minutos más tarde manda un mensaje muy corto con lo que parece ser la contraseña.
 
-![correo con la posible contraseña](capturas/36-mail7.png)
+![correo con la posible contraseña](../capturas/36-mail7.png)
 
 *Captura 36. Mensaje con la posible contraseña, a las 15:10.*
 
@@ -274,11 +274,11 @@ No abrí el enlace, porque lleva fuera del disco que me encargaron revisar.
 
 Para saber quién escribía, miré los datos internos de uno de los correos a Phy, enviado desde la misma cuenta. El remitente figura como Richard Eduardo Warner.
 
-![datos del remitente](capturas/37-mail3.png)
+![datos del remitente](../capturas/37-mail3.png)
 
 *Captura 37. El nombre completo de Richard como remitente.*
 
-![cuentas del correo a Phy](capturas/38-mail4.png)
+![cuentas del correo a Phy](../capturas/38-mail4.png)
 
 *Captura 38. Las cuentas de Richard y de Phy.*
 
