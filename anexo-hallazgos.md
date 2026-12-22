@@ -2,6 +2,8 @@
 
 ### Datos USB
 
+| Campo | Valor |
+|---|---|
 | Ruta completa | C:/Windows/System32/config/SYSTEM |
 | Contenido | Datos del usb usado en el dispositivo |
 | Hora Creación | 2019-12-07 10:03:44 CET |
@@ -13,6 +15,8 @@
 
 ### Historial Deporte
 
+| Campo | Valor |
+|---|---|
 | Ruta completa | C:/Users/Richard/AppData/Roaming/Opera Software/Opera Stable/History |
 | Contenido | Historial de búsqueda sobre deportes en horario de trabajo |
 | Hora Creación | 2023-02-20 19:42:16 CET |
@@ -24,6 +28,8 @@
 
 ### Historial Musica
 
+| Campo | Valor |
+|---|---|
 | Ruta completa | C:7Users/Richard/AppData/Roaming/Opera Software/Opera Stable/History |
 | Contenido | Historial de búsqueda sobre música en horario de trabajo |
 | Hora Creación | 2023-02-20 19:42:16 CET |
@@ -35,6 +41,8 @@
 
 ### Historial Peliculas
 
+| Campo | Valor |
+|---|---|
 | Ruta completa | C:/Users/Richard/AppData/Roaming/Opera Software/Opera Stable/History |
 | Contenido | Historial de búsqueda sobre películas en horario de trabajo |
 | Hora Creación | 2023-02-20 19:42:16 CET |
@@ -46,6 +54,8 @@
 
 ### Correo "melaspiro"
 
+| Campo | Valor |
+|---|---|
 | Ruta completa | C:/Users/Richard/AppData/Roaming/Thunderbird/Profiles/tvtlv94f.default-release/ImapMail/imap.gmail.com/[Gmail].sbd/Enviados |
 | Contenido | Correo remarcando que ha decido desaparecer y tomar unas vacaciones después de irse de la empresa. |
 | Hora Creación | 2023-02-20 20:53:13 CET |
@@ -57,6 +67,8 @@
 
 ### Historial Viaje
 
+| Campo | Valor |
+|---|---|
 | Ruta completa | C:/Users/Richard/AppData/Roaming/Opera Software/Opera Stable/History |
 | Contenido | Historial de búsquedas sobre viajes, vuelos y destino. |
 | Hora Creación | 2023-02-20 19:42:16 CET |
@@ -68,6 +80,8 @@
 
 ### Correo Material
 
+| Campo | Valor |
+|---|---|
 | Ruta completa | C:/Users/Richard/AppData/Roaming/Thunderbird/Profiles/tvtlv94f.default-release/ImapMail/imap.gmail.com/[Gmail].sbd/Enviados |
 | Contenido | Captura sobre el correo enviado, citando el envió de información confidencial a terceros. |
 | Hora Creación | 2023-02-20 20:53:13 CET |
