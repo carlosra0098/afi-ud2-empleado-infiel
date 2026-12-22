@@ -242,31 +242,31 @@ Por último busqué más rastros. Aparecen complementos propios de Opera, mientr
 
 Esta es la parte más importante del caso. Abrí la carpeta de correos enviados y vi varios mensajes a un tal Tom.
 
-![correos enviados](../capturas/32-mail1.png)
+![correos enviados](../capturas/mail1.png)
 
 *Captura 32. Correos enviados por Richard.*
 
 En el correo «Cambios», Richard dice que pueden llegar a un acuerdo. Ofrece mandar una muestra, pide el dinero para el día siguiente y un contrato listo para firmar.
 
-![correo Cambios](../capturas/33-mail2.png)
+![correo Cambios](../capturas/mail2.png)
 
 *Captura 33. La oferta a Tom, 22 de febrero a las 00:58.*
 
 Ocho minutos después le escribe otra vez.
 
-![siguiente correo a Tom](../capturas/34-mail5.png)
+![siguiente correo a Tom](../capturas/mail5.png)
 
 *Captura 34. Las dos cuentas de correo de la conversación.*
 
 Por la tarde le envía un enlace para descargar «el material». Le avisa de que está protegido y de que le dará la contraseña cuando reciba el dinero, que pide en bitcoin.
 
-![correo con el enlace](../capturas/35-mail6.png)
+![correo con el enlace](../capturas/mail6.png)
 
 *Captura 35. El enlace y la petición de pago, 22 de febrero a las 15:06.*
 
 Cuatro minutos más tarde manda un mensaje muy corto con lo que parece ser la contraseña.
 
-![correo con la posible contraseña](../capturas/36-mail7.png)
+![correo con la posible contraseña](../capturas/mail7.png)
 
 *Captura 36. Mensaje con la posible contraseña, a las 15:10.*
 
@@ -274,11 +274,11 @@ No abrí el enlace, porque lleva fuera del disco que me encargaron revisar.
 
 Para saber quién escribía, miré los datos internos de uno de los correos a Phy, enviado desde la misma cuenta. El remitente figura como Richard Eduardo Warner.
 
-![datos del remitente](../capturas/37-mail3.png)
+![datos del remitente](../capturas/mail3.png)
 
 *Captura 37. El nombre completo de Richard como remitente.*
 
-![cuentas del correo a Phy](../capturas/38-mail4.png)
+![cuentas del correo a Phy](../capturas/mail4.png)
 
 *Captura 38. Las cuentas de Richard y de Phy.*
 
