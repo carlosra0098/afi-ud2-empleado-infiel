@@ -154,7 +154,7 @@
 | Tamaño lógico | 147483 |
 | Hash MD5 | ad91206948c9ad39e4cbd5c8c19101a5 |
 | Hash SHA256 | fb18f6e21cb45f1f0a22771658ef7505a6e93bd78c4a6591a3c8817b53bb14fe |
-| La captura | ![](capturas/p7-correo1 1.png) |
+| La captura | ![](capturas/p7-correo1.png) |
 
 ### Datos de navegadores ajenos
 
@@ -331,8 +331,8 @@
 | Hora Acceso | 2023-02-22 22:56:41 CET |
 | Tamaño lógico | 1310720 bytes |
 | Hash | Autopsy indica «Not calculated» |
-| La captura | ![](capturas/06-NTuser-filemetadata.png) |
-| La captura | ![](capturas/26-run.png) |
+| La captura | ![](capturas/NTuser-filemetadata.png) |
+| La captura | ![](capturas/run.png) |
 
 ### Opera instalado en el equipo
 
