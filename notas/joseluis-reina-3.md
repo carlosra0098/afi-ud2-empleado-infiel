@@ -153,7 +153,11 @@ A las **21:47 UTC+1 Madrid/Europa** localizamos usando el análisis de resultado
 
 En la captura vemos como el directorio del disco duro revela el nombre del usuario que tiene la sesión iniciada como "richard", además de verificar que el login del sistema corresponde al mismo.
 
+Si usamos la herramienta Windows Register Recovery versión 3.1.3.0 y utilizamos el archivo SAM sacado de ``C://Windows/System32/config/SAM`` desde Autopsy.
 
+![hallazo_logoff](../capturas/P14-logoff.png)
+
+Podemos ver como el usuario "Richard", el cual confirmamos que pertenece al sospechoso en los datos del SAM corroboramos que su último inicio de sesión fue el 22/2/2023 a las 1:55:18 PM
 
 ### El nombre del equipo y la versión del sistema operativo.
 A las **22:27 UTC+1 Madrid/Europa** localizamos la información gracias al Data Artifact de "Operating System Information" dentro de la herramienta Autopsy versión 4.23.1:
