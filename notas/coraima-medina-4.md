@@ -23,25 +23,25 @@ Lo primero fue comprobar que trabajaba con la misma copia que entregó el client
 
 Abrí la carpeta donde tenía la copia y pedí al ordenador que calculara la huella. Tardó un rato, porque son 50 GB.
 
-![primera huella de la copia](../capturas/01-SHA1.png)
+![primera huella de la copia](../capturas/SHA1.png)
 
 *Captura 1. La copia del disco y su primera huella.*
 
 Después, en vez de comparar los números a ojo, dejé que lo hiciera el propio ordenador. Contestó «True», es decir, que son iguales.
 
-![comparación de la huella](../capturas/02-SHA1-comprobacion.png)
+![comparación de la huella](../capturas/SHA1-comprobacion.png)
 
 *Captura 2. La comparación da un resultado correcto.*
 
 Calculé también una segunda huella con otro método y la repetí para ver que siempre salía lo mismo.
 
-![segunda huella](../capturas/03-SHA256-mas-comprobacion.png)
+![segunda huella](../capturas/SHA256-mas-comprobacion.png)
 
 *Captura 3. Segunda huella, calculada dos veces con el mismo resultado.*
 
 Y una tercera, para dejar las tres anotadas.
 
-![tercera huella](../capturas/04-MD5.png)
+![tercera huella](../capturas/MD5.png)
 
 *Captura 4. Tercera huella de la copia.*
 
@@ -53,13 +53,13 @@ Abrí la copia con Autopsy, un programa que permite mirar un disco por dentro si
 
 El primero guarda las cuentas de usuario del ordenador. Lo encontré dentro de la carpeta de Windows.
 
-![archivo de cuentas de usuario](../capturas/05-SAM-FileMetaData.png)
+![archivo de cuentas de usuario](../capturas/SAM-FileMetaData.png)
 
 *Captura 5. El archivo donde Windows guarda las cuentas.*
 
 El segundo está en la carpeta personal de Richard y guarda sus preferencias y parte de su actividad.
 
-![archivo personal de Richard](../capturas/06-NTuser-filemetadata.png)
+![archivo personal de Richard](../capturas/NTuser-filemetadata.png)
 
 *Captura 6. El archivo con la configuración de Richard.*
 
@@ -69,29 +69,29 @@ Saqué una copia de estos archivos para abrirlos con otro programa, Registry Exp
 
 En Autopsy abrí la lista de cuentas. Casi todas son del propio Windows; la única con nombre de persona es la de **Richard**.
 
-![cuentas del ordenador](../capturas/07-OS-Fecha.png)
+![cuentas del ordenador](../capturas/OS-Fecha.png)
 
 *Captura 7. La cuenta de Richard y su carpeta personal.*
 
 Luego busqué esa misma cuenta en el archivo que había sacado antes, donde Windows apunta la fecha de la última entrada.
 
-![ficha de la cuenta de Richard](../capturas/08-sesion.png)
+![ficha de la cuenta de Richard](../capturas/sesion.png)
 
 *Captura 8. La ficha de la cuenta de Richard.*
 
-![la misma ficha con otro archivo abierto](../capturas/09-SAM-fecha.png)
+![la misma ficha con otro archivo abierto](../capturas/SAM-fecha.png)
 
 *Captura 9. La misma ficha, ya con otro archivo de Windows abierto al lado.*
 
 Para confirmarlo miré el diario de Windows, donde queda escrito cada inicio de sesión. Filtré la lista para ver solo las entradas correctas y busqué la de esa hora.
 
-![lista de inicios de sesión](../capturas/10-visor-eventos.png)
+![lista de inicios de sesión](../capturas/visor-eventos.png)
 
 *Captura 10. Inicios de sesión del 22 de febrero.*
 
 Al abrirla se ve el nombre de Richard y que entró directamente en el ordenador, no a distancia.
 
-![detalle del inicio de sesión](../capturas/11-visor-richard.png)
+![detalle del inicio de sesión](../capturas/visor-richard.png)
 
 *Captura 11. Detalle del inicio de sesión de Richard.*
 
@@ -101,13 +101,13 @@ Al abrirla se ve el nombre de Richard y que entró directamente en el ordenador,
 
 Este dato lo da Autopsy directamente, en el apartado de información del sistema.
 
-![información del sistema](../capturas/12-version-nombreequipo.png)
+![información del sistema](../capturas/version-nombreequipo.png)
 
 *Captura 12. Nombre del ordenador, versión de Windows y propietario.*
 
 Lo contrasté con lo que Windows tiene apuntado sobre sí mismo, y coincide.
 
-![versión de Windows](../capturas/13-Registry-versionnequipo.png)
+![versión de Windows](../capturas/Registry-versionnequipo.png)
 
 *Captura 13. Los mismos datos vistos desde los archivos de Windows.*
 
